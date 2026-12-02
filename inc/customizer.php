@@ -31,6 +31,31 @@ function frutiger_aero_customize_register( $wp_customize ) {
 			)
 		);
 	}
+
+	$wp_customize->add_section(
+		'frutiger_aero_footer',
+		array(
+			'title'    => __( 'Footer Settings', 'frutiger-aero' ),
+			'priority' => 160,
+		)
+	);
+
+	$wp_customize->add_setting(
+		'frutiger_aero_show_footer_credit',
+		array(
+			'default'           => true,
+			'sanitize_callback' => 'wp_validate_boolean',
+		)
+	);
+
+	$wp_customize->add_control(
+		'frutiger_aero_show_footer_credit',
+		array(
+			'label'   => __( 'Show theme credits in footer', 'frutiger-aero' ),
+			'section' => 'frutiger_aero_footer',
+			'type'    => 'checkbox',
+		)
+	);
 }
 add_action( 'customize_register', 'frutiger_aero_customize_register' );
 
