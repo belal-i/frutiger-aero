@@ -1,4 +1,4 @@
-# Copyright (C) 2024 - 2026 Belal Ibrahim
+# Copyright (C) 2024 - 2026 Brian Robert Belal
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
@@ -27,7 +27,7 @@ msgid "A theme inspired by the Frutiger Aero aesthetic of the early 2000s."
 msgstr ""
 
 #. Author of the theme
-msgid "Belal Ibrahim"
+msgid "Brian Robert Belal"
 msgstr ""
 
 #. Author URI of the theme

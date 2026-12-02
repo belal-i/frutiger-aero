@@ -2,7 +2,7 @@
 
 Theme Name: Frutiger Aero
 Theme URI: https://github.com/belal-i/frutiger-aero
-Author: Belal Ibrahim
+Author: Brian Robert Belal
 Author URI: https://github.com/belal-i
 Description: A theme inspired by the Frutiger Aero aesthetic of the early 2000s.
 Version: 1.3.0
@@ -91,7 +91,7 @@ Frutiger Aero includes support for WooCommerce and for Infinite Scroll in Jetpac
 
 == Copyright ==
 
-Frutiger Aero WordPress Theme, Copyright 2024 - 2026 Belal Ibrahim
+Frutiger Aero WordPress Theme, Copyright 2024 - 2026 Brian Robert Belal
 Frutiger Aero is distributed under the terms of the GNU GPLv2.
 
 This program is free software: you can redistribute it and/or modify
