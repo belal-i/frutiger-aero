@@ -11,12 +11,12 @@
     "license": "GPL-2.0-or-later",
     "authors": [
         {
-            "name": "Belal Ibrahim",
+            "name": "Brian Robert Belal",
             "homepage": "https://github.com/belal-i"
         }
     ],
     "require": {
-        "php": ">=5.6"
+        "php": ">=7.4"
     },
     "require-dev": {
         "dealerdirect/phpcodesniffer-composer-installer": "^0.7.0",

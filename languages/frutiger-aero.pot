@@ -1,8 +1,8 @@
-# Copyright (C) 2024 - 2026 Belal Ibrahim
+# Copyright (C) 2024 - 2026 Brian Robert Belal
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: frutiger-aero 1.0.0\n"
+"Project-Id-Version: frutiger-aero 1.4.0\n"
 "Report-Msgid-Bugs-To: https://github.com/belal-i/frutiger-aero/issues\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -27,7 +27,7 @@ msgid "A theme inspired by the Frutiger Aero aesthetic of the early 2000s."
 msgstr ""
 
 #. Author of the theme
-msgid "Belal Ibrahim"
+msgid "Brian Robert Belal"
 msgstr ""
 
 #. Author URI of the theme
