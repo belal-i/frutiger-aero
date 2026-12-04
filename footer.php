@@ -34,7 +34,7 @@
 							'frutiger-aero'
 						),
 						'frutiger-aero v' . FRUTIGER_AERO_VERSION,
-						'<a href="https://github.com/belal-i">Brian Robert Belal</a>'
+						'<a href="https://unrandom.tech">Brian Robert Belal</a>'
 					);
 					?>
 			</div><!-- .site-info -->
