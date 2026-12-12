@@ -2,7 +2,7 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: frutiger-aero 1.4.1-dev\n"
+"Project-Id-Version: frutiger-aero 1.4.1-alpha.1\n"
 "Report-Msgid-Bugs-To: https://github.com/brianbelal/frutiger-aero/issues\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
