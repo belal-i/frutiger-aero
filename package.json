@@ -9,13 +9,13 @@
     "Theme",
     "Frutiger Aero"
   ],
-  "homepage": "https://github.com/belal-i/frutiger-aero",
+  "homepage": "https://github.com/brianbelal/frutiger-aero",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/belal-i/frutiger-aero.git"
+    "url": "git+https://github.com/brianbelal/frutiger-aero.git"
   },
   "bugs": {
-    "url": "https://github.com/belal-i/frutiger-aero/issues"
+    "url": "https://github.com/brianbelal/frutiger-aero/issues"
   },
   "devDependencies": {
     "@wordpress/scripts": "^19.2.2",

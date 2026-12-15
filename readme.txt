@@ -1,9 +1,9 @@
 === Frutiger Aero ===
 
 Theme Name: Frutiger Aero
-Theme URI: https://github.com/belal-i/frutiger-aero
+Theme URI: https://github.com/brianbelal/frutiger-aero
 Author: Brian Robert Belal
-Author URI: https://github.com/belal-i
+Author URI: https://github.com/brianbelal
 Description: A theme inspired by the Frutiger Aero aesthetic of the early 2000s.
 Version: 1.4.0
 Tags: two-columns
