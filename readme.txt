@@ -5,7 +5,7 @@ Theme URI: https://github.com/brianbelal/frutiger-aero
 Author: Brian Robert Belal
 Author URI: https://github.com/brianbelal
 Description: A theme inspired by the Frutiger Aero aesthetic of the early 2000s.
-Version: 1.4.1-alpha.1
+Version: 1.4.1-rc.1
 Tags: two-columns
 Requires at least: 4.5
 Tested up to: 7.1
