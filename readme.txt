@@ -1,11 +1,11 @@
 === Frutiger Aero ===
 
 Theme Name: Frutiger Aero
-Theme URI: https://github.com/belal-i/frutiger-aero
+Theme URI: https://github.com/brianbelal/frutiger-aero
 Author: Brian Robert Belal
-Author URI: https://github.com/belal-i
+Author URI: https://github.com/brianbelal
 Description: A theme inspired by the Frutiger Aero aesthetic of the early 2000s.
-Version: 1.4.0
+Version: 1.4.1
 Tags: two-columns
 Requires at least: 4.5
 Tested up to: 7.1
@@ -30,6 +30,10 @@ A theme inspired by the Frutiger Aero aesthetic of the early 2000s.
 Frutiger Aero includes support for WooCommerce and for Infinite Scroll in Jetpack.
 
 == Changelog ==
+
+= 1.4.1 - December 16 2026
+* Fix text color of sidebar search button.
+* Update meta info.
 
 = 1.4.0 - December 3 2026
 * Add Customizer option to hide theme credit in footer.
